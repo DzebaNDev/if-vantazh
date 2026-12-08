@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вантажники та вантажні перевезення в Івано-Франківську | ІФ Вантаж</title>
+  <meta name="description" content="Професійні вантажники та вантажні перевезення в Івано-Франківську та області. Квартирні й офісні переїзди, занесення будматеріалів, вивіз сміття, такелаж. Подача від 30 хв." />
+
+  <!-- Іконка сайту та колір верхньої панелі на смартфонах -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta name="theme-color" content="#0f172a" />
+
+  <!-- Прев'ю для Telegram, Viber, Facebook (Open Graph) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="uk_UA" />
+  <meta property="og:title" content="ІФ Вантаж — Вантажники, демонтаж та перевезення в Івано-Франківську" />
+  <meta property="og:description" content="Квартирні переїзди, занесення будматеріалів, демонтаж, вивіз сміття, такелаж. Працюємо 24/7. Тел: +38 (093) 480-79-44" />
+  <meta property="og:image" content="img/og-preview.jpg" />
+
+  <!-- Шрифт Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS (для швидкої розробки) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+
+  <!-- Іконки Lucide -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Мікророзмітка для Google (Local SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MovingCompany",
+    "name": "ІФ Вантаж",
+    "description": "Послуги вантажників та вантажні перевезення в Івано-Франківську та області",
+    "telephone": "+380934807944",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Івано-Франківськ",
+      "addressRegion": "Івано-Франківська область",
+      "addressCountry": "UA"
+    },
+    "areaServed": "Івано-Франківськ та Івано-Франківська область",
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased pb-20 md:pb-0">
+
+  <!-- ШАПКА САЙТУ -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-extrabold text-xl tracking-tight text-slate-900">
+        <span class="w-9 h-9 rounded-lg bg-amber-500 text-slate-950 flex items-center justify-center">
+          <i data-lucide="truck" class="w-5 h-5"></i>
+        </span>
+        <span>ІФ<span class="text-amber-600">Вантаж</span></span>
+      </a>
+
+      <!-- Навігація для ПК -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#services" class="hover:text-slate-950 transition">Послуги</a>
+        <a href="#why-us" class="hover:text-slate-950 transition">Переваги</a>
+        <a href="#works" class="hover:text-slate-950 transition">Наші роботи</a>
+        <a href="#faq" class="hover:text-slate-950 transition">Питання</a>
+      </nav>
+
+      <!-- Контакти в шапці -->
+      <div class="hidden md:flex items-center gap-3">
+        <a href="https://t.me/if_cargo" target="_blank" rel="noopener" aria-label="Telegram"
+           class="w-10 h-10 rounded-lg bg-sky-50 text-sky-600 hover:bg-sky-500 hover:text-white flex items-center justify-center transition">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+        </a>
+        <a href="viber://chat?number=%2B380978079564" aria-label="Viber"
+           class="w-10 h-10 rounded-lg bg-purple-50 text-purple-600 hover:bg-purple-600 hover:text-white flex items-center justify-center transition">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M11.4 0C5.3 0 1 4.1 1 9.8c0 2.9 1.1 5.4 3 7.2l-.8 3.6c-.1.5.3.9.8.8l3.7-1c1.2.4 2.4.6 3.7.6 6.1 0 10.6-4.1 10.6-9.8C22 4.1 17.5 0 11.4 0zm5.5 14.3c-.2.6-1.3 1.2-1.8 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4-.1.7.5.2.6.8 2.1.9 2.2.1.1.1.3 0 .5-.1.2-.2.3-.3.5-.1.2-.3.3-.4.5-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.9.9 2.2 1.1.3.2.6.2.6.4.1.2.1.8-.1 1.4z"/></svg>
+        </a>
+        <a href="tel:+380934807944"
+           class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-4 py-2.5 rounded-lg transition">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          +38 (093) 480-79-44
+        </a>
+      </div>
+
+      <!-- Кнопка мобільного меню -->
+      <button id="menu-btn" aria-label="Меню" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Мобільне меню -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-3 text-base font-medium">
+      <a href="#services" class="mobile-link block py-1.5 text-slate-700">Послуги</a>
+      <a href="#why-us" class="mobile-link block py-1.5 text-slate-700">Переваги</a>
+      <a href="#works" class="mobile-link block py-1.5 text-slate-700">Наші роботи</a>
+      <a href="#faq" class="mobile-link block py-1.5 text-slate-700">Часті питання</a>
+      <a href="tel:+380934807944" class="block pt-2 font-bold text-amber-600">+38 (093) 480-79-44</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ПЕРШИЙ ЕКРАН (HERO) -->
+    <section class="bg-slate-900 text-white py-14 md:py-24">
+      <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-slate-800 border border-slate-700 text-amber-400 text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-full">
+            <i data-lucide="map-pin" class="w-4 h-4"></i>
+            Івано-Франківськ, передмістя та область • Щодня цілодобово
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight tracking-tight">
+            Вантажники, демонтаж та перевезення в Івано-Франківську
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg max-w-xl">
+            Квартирні й офісні переїзди, занесення будматеріалів, демонтаж, вивіз сміття та розвантаження фур. Працюємо напряму без зайвих накруток — озвучуємо чесну вартість по телефону.
+          </p>
+
+          <!-- Кнопки зв'язку -->
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <a href="tel:+380934807944"
+               class="inline-flex items-center justify-center gap-2.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-base px-6 py-4 rounded-xl shadow-lg shadow-amber-500/20 transition">
+              <i data-lucide="phone-call" class="w-5 h-5"></i>
+              Подзвонити зараз
+            </a>
+            <div class="grid grid-cols-2 gap-3">
+              <a href="https://t.me/if_cargo" target="_blank" rel="noopener"
+                 class="inline-flex items-center justify-center gap-2 bg-sky-500 hover:bg-sky-400 text-white font-semibold px-5 py-4 rounded-xl transition">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+                Telegram
+              </a>
+              <a href="viber://chat?number=%2B380978079564"
+                 class="inline-flex items-center justify-center gap-2 bg-purple-600 hover:bg-purple-500 text-white font-semibold px-5 py-4 rounded-xl transition">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M11.4 0C5.3 0 1 4.1 1 9.8c0 2.9 1.1 5.4 3 7.2l-.8 3.6c-.1.5.3.9.8.8l3.7-1c1.2.4 2.4.6 3.7.6 6.1 0 10.6-4.1 10.6-9.8C22 4.1 17.5 0 11.4 0zm5.5 14.3c-.2.6-1.3 1.2-1.8 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4-.1.7.5.2.6.8 2.1.9 2.2.1.1.1.3 0 .5-.1.2-.2.3-.3.5-.1.2-.3.3-.4.5-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.9.9 2.2 1.1.3.2.6.2.6.4.1.2.1.8-.1 1.4z"/></svg>
+                Viber
+              </a>
+            </div>
+          </div>
+
+          <!-- Ключові гарантії -->
+          <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-800 text-sm">
+            <div>
+              <p class="font-bold text-white text-lg">від 30 хв</p>
+              <p class="text-slate-400">Подача по місту</p>
+            </div>
+            <div>
+              <p class="font-bold text-white text-lg">100%</p>
+              <p class="text-slate-400">Швидко та акуратно</p>
+            </div>
+            <div>
+              <p class="font-bold text-white text-lg">0 грн</p>
+              <p class="text-slate-400">Прихованих доплат</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Права картка: Швидкий прорахунок замість калькулятора -->
+        <div class="md:col-span-5">
+          <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6 sm:p-8 space-y-5">
+            <div class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center">
+              <i data-lucide="camera" class="w-6 h-6"></i>
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold">Дізнайтеся точну ціну за 2 хвилини</h2>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Подзвоніть або напишіть нам у месенджер — підберемо потрібну кількість людей, авто і назвемо фінальну вартість.
+            </p>
+            <ul class="space-y-2.5 text-sm text-slate-200">
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                Вкажіть адресу та поверхи (чи є ліфт)
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                Напишіть, чи потрібне вантажне авто
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                Відповідаємо протягом декількох хвилин
+              </li>
+            </ul>
+            <a href="tel:+380934807944"
+               class="w-full inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-slate-950 font-bold py-3.5 px-4 rounded-xl transition">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+              +38 (093) 480-79-44
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПОСЛУГИ -->
+    <section id="services" class="py-16 md:py-20">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="max-w-2xl mb-12">
+          <h2 class="text-3xl font-extrabold text-slate-900">Наші послуги</h2>
+          <p class="text-slate-600 mt-2">Виконуємо як окремі роботи вантажників, так і комплексні перевезення «під ключ» з нашим транспортом.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Картка 1 -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-md transition">
+            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+              <i data-lucide="home" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Квартирні та офісні переїзди</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">Акуратне перевезення меблів, побутової техніки, оргтехніки та особистих речей. Фіксуємо вантаж ременями в кузові.</p>
+          </div>
+
+          <!-- Картка 2 -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-md transition">
+            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+              <i data-lucide="blocks" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Занесення будматеріалів</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">Підйом плитки, цементу, гіпсокартону, вікон та дверей ліфтом або по сходах.</p>
+          </div>
+
+          <!-- Картка 3 -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-md transition">
+            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+              <i data-lucide="trash-2" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Вивіз будівельного сміття</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">Збір у мішки, спуск та вивіз сміття після ремонту, старих меблів, віконних рам та непотрібної техніки.</p>
+          </div>
+
+          <!-- Картка 4 -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-md transition">
+            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+              <i data-lucide="package-open" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Розвантаження фур і складів</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">Швидка подача бригади для розвантаження/завантаження фур, контейнерів та роботи на складах.</p>
+          </div>
+
+          <!-- Картка 5 -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-md transition">
+            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+              <i data-lucide="dumbbell" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Такелажні роботи</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">Переміщення важких предметів понад 100 кг: сейфи, піаніно, твердопаливні котли, холодильне та торгове обладнання.</p>
+          </div>
+
+          <!-- Картка 6 -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-md transition">
+            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+              <i data-lucide="wrench" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Розбирання та пакування меблів</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">Маємо власний інструмент та пакувальні матеріали (стрейч, картон, скотч). Розберемо шафу чи ліжко та зберемо на новому місці.</p>
+          </div>
+
+          <!-- Картка 7 -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-md transition">
+            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+              <i data-lucide="hammer" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Демонтажні роботи</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">Демонтаж стін, перегородок, плитки, стяжки, штукатурки, старих меблів — з виносом матеріалу й прибиранням.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- ПЕРЕВАГИ -->
+    <section id="why-us" class="py-16 md:py-20">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-extrabold text-slate-900 mb-10">Чому клієнти обирають нас</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white border border-slate-200 rounded-2xl p-5">
+            <i data-lucide="shield-check" class="w-7 h-7 text-amber-600 mb-3"></i>
+            <h3 class="font-bold text-base mb-1.5">Відповідальність за майно</h3>
+            <p class="text-sm text-slate-600">Працюємо акуратно з дверними прорізами, ліфтами та делікатними меблями. Оплата — після завершення робіт.</p>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-5">
+            <i data-lucide="clock" class="w-7 h-7 text-amber-600 mb-3"></i>
+            <h3 class="font-bold text-base mb-1.5">Пунктуальна подача</h3>
+            <p class="text-sm text-slate-600">Приїжджаємо точно на обумовлений час. Терміновий виїзд по Івано-Франківську — від 40–60 хвилин.</p>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-5">
+            <i data-lucide="briefcase" class="w-7 h-7 text-amber-600 mb-3"></i>
+            <h3 class="font-bold text-base mb-1.5">Свій інструмент</h3>
+            <p class="text-sm text-slate-600">Завжди беремо ремені для перенесення, шуруповерт і базовий набір ключів. За потреби привеземо пакування.</p>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-5">
+            <i data-lucide="credit-card" class="w-7 h-7 text-amber-600 mb-3"></i>
+            <h3 class="font-bold text-base mb-1.5">Зручна оплата</h3>
+            <p class="text-sm text-slate-600">Приймаємо готівку, переказ на картку або безготівковий розрахунок для комерційних замовників.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- НАШІ РОБОТИ (ГАЛЕРЕЯ-СЛАЙДЕР) -->
+    <section id="works" class="py-16 md:py-20 bg-slate-100 border-t border-slate-200">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="flex items-end justify-between gap-4 mb-8">
+          <div class="max-w-xl">
+            <h2 class="text-3xl font-extrabold text-slate-900">Наші роботи</h2>
+            <p class="text-slate-600 mt-2">
+              Живі фото з наших виїздів по Івано-Франківську та області. Гортайте вбік або натисніть, щоб збільшити.
+            </p>
+          </div>
+
+          <!-- Кнопки гортання -->
+          <div class="hidden sm:flex items-center gap-2 shrink-0">
+            <button id="works-prev" aria-label="Попередні фото"
+                    class="w-11 h-11 rounded-xl bg-white border border-slate-200 hover:bg-amber-500 hover:border-amber-500 hover:text-slate-950 text-slate-700 flex items-center justify-center transition shadow-sm">
+              <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <button id="works-next" aria-label="Наступні фото"
+                    class="w-11 h-11 rounded-xl bg-white border border-slate-200 hover:bg-amber-500 hover:border-amber-500 hover:text-slate-950 text-slate-700 flex items-center justify-center transition shadow-sm">
+              <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Стрічка фото -->
+        <div id="works-slider"
+             class="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          
+          <div class="work-slide shrink-0 snap-start w-[82%] sm:w-[46%] lg:w-[32%] aspect-[4/3] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 cursor-pointer relative group shadow-sm">
+            <img src="img/work-1.webp" alt="Наші роботи — ІФ Вантаж" loading="lazy"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-slate-950/0 group-hover:bg-slate-950/20 transition flex items-center justify-center">
+              <span class="opacity-0 group-hover:opacity-100 bg-white/90 text-slate-900 p-2.5 rounded-full shadow transition">
+                <i data-lucide="zoom-in" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </div>
+
+          <div class="work-slide shrink-0 snap-start w-[82%] sm:w-[46%] lg:w-[32%] aspect-[4/3] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 cursor-pointer relative group shadow-sm">
+            <img src="img/work-2.webp" alt="Наші роботи — ІФ Вантаж" loading="lazy"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-slate-950/0 group-hover:bg-slate-950/20 transition flex items-center justify-center">
+              <span class="opacity-0 group-hover:opacity-100 bg-white/90 text-slate-900 p-2.5 rounded-full shadow transition">
+                <i data-lucide="zoom-in" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </div>
+
+          <div class="work-slide shrink-0 snap-start w-[82%] sm:w-[46%] lg:w-[32%] aspect-[4/3] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 cursor-pointer relative group shadow-sm">
+            <img src="img/work-3.webp" alt="Наші роботи — ІФ Вантаж" loading="lazy"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-slate-950/0 group-hover:bg-slate-950/20 transition flex items-center justify-center">
+              <span class="opacity-0 group-hover:opacity-100 bg-white/90 text-slate-900 p-2.5 rounded-full shadow transition">
+                <i data-lucide="zoom-in" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </div>
+
+          <div class="work-slide shrink-0 snap-start w-[82%] sm:w-[46%] lg:w-[32%] aspect-[4/3] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 cursor-pointer relative group shadow-sm">
+            <img src="img/work-4.webp" alt="Наші роботи — ІФ Вантаж" loading="lazy"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-slate-950/0 group-hover:bg-slate-950/20 transition flex items-center justify-center">
+              <span class="opacity-0 group-hover:opacity-100 bg-white/90 text-slate-900 p-2.5 rounded-full shadow transition">
+                <i data-lucide="zoom-in" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </div>
+
+          <div class="work-slide shrink-0 snap-start w-[82%] sm:w-[46%] lg:w-[32%] aspect-[4/3] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 cursor-pointer relative group shadow-sm">
+            <img src="img/work-5.webp" alt="Наші роботи — ІФ Вантаж" loading="lazy"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-slate-950/0 group-hover:bg-slate-950/20 transition flex items-center justify-center">
+              <span class="opacity-0 group-hover:opacity-100 bg-white/90 text-slate-900 p-2.5 rounded-full shadow transition">
+                <i data-lucide="zoom-in" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </div>
+
+          <div class="work-slide shrink-0 snap-start w-[82%] sm:w-[46%] lg:w-[32%] aspect-[4/3] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 cursor-pointer relative group shadow-sm">
+            <img src="img/work-6.webp" alt="Наші роботи — ІФ Вантаж" loading="lazy"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-slate-950/0 group-hover:bg-slate-950/20 transition flex items-center justify-center">
+              <span class="opacity-0 group-hover:opacity-100 bg-white/90 text-slate-900 p-2.5 rounded-full shadow transition">
+                <i data-lucide="zoom-in" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </div>
+
+          <div class="work-slide shrink-0 snap-start w-[82%] sm:w-[46%] lg:w-[32%] aspect-[4/3] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 cursor-pointer relative group shadow-sm">
+            <img src="img/work-7.webp" alt="Наші роботи — ІФ Вантаж" loading="lazy"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-slate-950/0 group-hover:bg-slate-950/20 transition flex items-center justify-center">
+              <span class="opacity-0 group-hover:opacity-100 bg-white/90 text-slate-900 p-2.5 rounded-full shadow transition">
+                <i data-lucide="zoom-in" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </div>
+
+          <div class="work-slide shrink-0 snap-start w-[82%] sm:w-[46%] lg:w-[32%] aspect-[4/3] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 cursor-pointer relative group shadow-sm">
+            <img src="img/work-8.webp" alt="Наші роботи — ІФ Вантаж" loading="lazy"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-slate-950/0 group-hover:bg-slate-950/20 transition flex items-center justify-center">
+              <span class="opacity-0 group-hover:opacity-100 bg-white/90 text-slate-900 p-2.5 rounded-full shadow transition">
+                <i data-lucide="zoom-in" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </div>
+
+          <div class="work-slide shrink-0 snap-start w-[82%] sm:w-[46%] lg:w-[32%] aspect-[4/3] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 cursor-pointer relative group shadow-sm">
+            <img src="img/work-9.webp" alt="Наші роботи — ІФ Вантаж" loading="lazy"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-slate-950/0 group-hover:bg-slate-950/20 transition flex items-center justify-center">
+              <span class="opacity-0 group-hover:opacity-100 bg-white/90 text-slate-900 p-2.5 rounded-full shadow transition">
+                <i data-lucide="zoom-in" class="w-5 h-5"></i>
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ЧАСТІ ПИТАННЯ (FAQ) -->
+    <section id="faq" class="py-16 bg-white border-t border-slate-200">
+      <div class="max-w-3xl mx-auto px-4">
+        <h2 class="text-3xl font-extrabold text-slate-900 mb-8 text-center">Часті запитання</h2>
+
+        <div class="space-y-3" id="faq-list">
+          <div class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+            <button class="faq-btn w-full text-left px-5 py-4 font-semibold flex justify-between items-center bg-slate-50 hover:bg-slate-100 transition">
+              <span>За скільки часу краще замовляти вантажників?</span>
+              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform"></i>
+            </button>
+            <div class="faq-content hidden px-5 py-4 text-sm text-slate-600 border-t border-slate-200">
+              Для планових переїздів краще бронювати за 1–2 дні, щоб ми закріпили за вами точний час і авто. Якщо потрібно терміново — дзвоніть, часто можемо приїхати вже за 30–60 хвилин.
+            </div>
+          </div>
+
+          <div class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+            <button class="faq-btn w-full text-left px-5 py-4 font-semibold flex justify-between items-center bg-slate-50 hover:bg-slate-100 transition">
+              <span>Чи виїжджаєте за межі Івано-Франківська?</span>
+              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform"></i>
+            </button>
+            <div class="faq-content hidden px-5 py-4 text-sm text-slate-600 border-t border-slate-200">
+              Так, працюємо в усіх приміських селах (Крихівці, Угорники, Вовчинець, Хриплин, Драгомирчани, Микитинці), а також виїжджаємо по всій області (Калуш, Коломия, Надвірна, Яремче, Буковель).
+            </div>
+          </div>
+
+          <div class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+            <button class="faq-btn w-full text-left px-5 py-4 font-semibold flex justify-between items-center bg-slate-50 hover:bg-slate-100 transition">
+              <span>Чи зміниться ціна під час виконання робіт?</span>
+              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform"></i>
+            </button>
+            <div class="faq-content hidden px-5 py-4 text-sm text-slate-600 border-t border-slate-200">
+              Ні. Якщо обсяг робіт відповідає тому, що ви описали по телефону чи на фото, вартість залишається фіксованою. Усі можливі доплати (наприклад, ручний підйом без ліфта чи предмети понад 100 кг) озвучуємо наперед.
+            </div>
+          </div>
+
+          <div class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+            <button class="faq-btn w-full text-left px-5 py-4 font-semibold flex justify-between items-center bg-slate-50 hover:bg-slate-100 transition">
+              <span>Чи працюєте у вихідні та вечірній час?</span>
+              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform"></i>
+            </button>
+            <div class="faq-content hidden px-5 py-4 text-sm text-slate-600 border-t border-slate-200">
+              Так, працюємо без вихідних. За попередньою домовленістю можливий ранній або пізній виїзд.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ФІНАЛЬНИЙ ЗАКЛИК ДО ДІЇ -->
+    <section class="bg-amber-500 py-14">
+      <div class="max-w-4xl mx-auto px-4 text-center space-y-6">
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-950">Потрібні вантажники або авто вже сьогодні?</h2>
+        <p class="text-slate-900 font-medium max-w-xl mx-auto">
+          Подзвоніть або напишіть у зручний месенджер — відповімо одразу й безкоштовно прорахуємо ваше замовлення.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="tel:+380934807944" class="inline-flex items-center gap-2 bg-slate-950 hover:bg-slate-800 text-white font-bold px-7 py-4 rounded-xl transition">
+            <i data-lucide="phone" class="w-5 h-5"></i>
+            +38 (093) 480-79-44
+          </a>
+          <a href="https://t.me/if_cargo" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-sky-600 font-bold px-6 py-4 rounded-xl transition">
+            Написати в Telegram
+          </a>
+          <a href="viber://chat?number=%2B380978079564" class="inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-purple-700 font-bold px-6 py-4 rounded-xl transition">
+            Написати у Viber
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ФУТЕР -->
+  <footer class="bg-slate-950 text-slate-400 py-10 text-sm">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="text-center md:text-left">
+        <p class="text-white font-bold text-base">ІФ Вантаж</p>
+        <p class="mt-1">Вантажники, демонтаж та вантажні перевезення • Івано-Франківськ і область</p>
+      </div>
+      <div class="text-center md:text-right">
+        <p>Графік роботи: Пн–Нд, цілодобово</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ЗАКРІПЛЕНА ПАНЕЛЬ ЗВ'ЯЗКУ ДЛЯ СМАРТФОНІВ -->
+  <div class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white border-t border-slate-200 shadow-2xl px-3 py-2.5 grid grid-cols-3 gap-2">
+    <a href="tel:+380934807944" class="flex items-center justify-center gap-1.5 bg-amber-500 text-slate-950 font-bold py-3 rounded-xl text-sm">
+      <i data-lucide="phone" class="w-4 h-4"></i>
+      Дзвінок
+    </a>
+    <a href="viber://chat?number=%2B380978079564" class="flex items-center justify-center gap-1.5 bg-purple-600 text-white font-semibold py-3 rounded-xl text-sm">
+      Viber
+    </a>
+    <a href="https://t.me/if_cargo" target="_blank" rel="noopener" class="flex items-center justify-center gap-1.5 bg-sky-500 text-white font-semibold py-3 rounded-xl text-sm">
+      Telegram
+    </a>
+  </div>
+  
+  <!-- МОДАЛЬНЕ ВІКНО ДЛЯ ПЕРЕГЛЯДУ ФОТО -->
+  <div id="lightbox" class="fixed inset-0 z-[60] hidden bg-slate-950/95 backdrop-blur-sm p-4 flex items-center justify-center select-none">
+    <span id="lightbox-counter" class="absolute top-5 left-5 text-slate-300 text-sm font-semibold"></span>
+
+    <button id="lightbox-close" aria-label="Закрити"
+            class="absolute top-4 right-4 text-white/80 hover:text-white bg-slate-800/80 p-2.5 rounded-full transition">
+      <i data-lucide="x" class="w-6 h-6"></i>
+    </button>
+
+    <button id="lightbox-prev" aria-label="Попереднє фото"
+            class="absolute left-3 sm:left-6 text-white/80 hover:text-white bg-slate-800/80 p-3 rounded-full transition">
+      <i data-lucide="chevron-left" class="w-6 h-6"></i>
+    </button>
+
+    <img id="lightbox-img" src="" alt="" class="max-h-[85vh] max-w-[85vw] rounded-xl object-contain shadow-2xl" />
+
+    <button id="lightbox-next" aria-label="Наступне фото"
+            class="absolute right-3 sm:right-6 text-white/80 hover:text-white bg-slate-800/80 p-3 rounded-full transition">
+      <i data-lucide="chevron-right" class="w-6 h-6"></i>
+    </button>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
